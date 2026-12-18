@@ -1,0 +1,11 @@
+.venv/
+.env
+.env.*
+!.env.example
+kaggle.json
+*.pem
+*.key
+__pycache__/
+.ipynb_checkpoints/
+data_raw/
+data_clean/

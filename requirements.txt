@@ -1,0 +1,9 @@
+kagglehub
+pandas
+pyarrow
+SQLAlchemy
+pyodbc
+jupyter
+ipykernel
+nbconvert
+google-genai
